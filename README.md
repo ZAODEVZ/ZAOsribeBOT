@@ -22,7 +22,7 @@ Discord voice + meeting capture bot for The ZAO. Replaces Craig with auto-proces
 ## Why it exists
 
 - Craig is great but manual - you download the recording, drop it into `/meeting`, watch whisper run, then hand-process.
-- For ZAO Devz cowork sessions and intro calls (4-7 calls/week), Craig + manual capture has been our bottleneck.
+- For ZAO CreatorZ cowork sessions and intro calls (4-7 calls/week), Craig + manual capture has been our bottleneck.
 - ZAOscribe collapses the loop: end the call, the receiver scoops the audio, `/meeting` produces the recap.
 
 ## Architecture
